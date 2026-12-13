@@ -11,28 +11,28 @@
 class RecallMcpGateway < Formula
   desc "MCP tool monitoring & governance gateway for AI agents"
   homepage "https://github.com/controlisai/recall-mcp-gateway"
-  version "1.0.0-beta.7"
+  version "1.0.0-beta.8"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.7/recall-mcp-gateway-darwin-arm64.tar.gz"
-      sha256 "02626b10896a65d8dbb3810e9d393e95e4d66a946522ac50e0b1a1970237cb39"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.8/recall-mcp-gateway-darwin-arm64.tar.gz"
+      sha256 "620b6c5c353ef539386ba8c5b1daae0cf572246d6589826acb819a7440816bf0"
     end
     on_intel do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.7/recall-mcp-gateway-darwin-amd64.tar.gz"
-      sha256 "d292acd736f0e1e976ad01de62f8e76e31f6fca3e49cb8ad39fd8d8595856386"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.8/recall-mcp-gateway-darwin-amd64.tar.gz"
+      sha256 "630c13e66b84c1b0e9698699871f20f074f2a3979c21dd9d44eea1c7974522f3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.7/recall-mcp-gateway-linux-arm64.tar.gz"
-      sha256 "37a83863376a8be3c519fcba22de8052e02a77280ca4b314ea170576d8ffd0c5"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.8/recall-mcp-gateway-linux-arm64.tar.gz"
+      sha256 "e68e0cdc8931c1d7bc1e5c1ff00a56905c5b8660375bac90fdb5b4fd47ab0d52"
     end
     on_intel do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.7/recall-mcp-gateway-linux-amd64.tar.gz"
-      sha256 "5f2a05dfd0e223f37a562cfe14bbf78a24a9d69edad867348ed25eee7ffed389"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.8/recall-mcp-gateway-linux-amd64.tar.gz"
+      sha256 "20a060d940504e4c7af1cdf550ea4f489417f4bb37baeb0c76ed938ea0aedd77"
     end
   end
 

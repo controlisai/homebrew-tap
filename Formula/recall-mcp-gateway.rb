@@ -11,28 +11,28 @@
 class RecallMcpGateway < Formula
   desc "MCP tool monitoring & governance gateway for AI agents"
   homepage "https://github.com/controlisai/recall-mcp-gateway"
-  version "1.0.0-beta.15"
+  version "1.0.0-beta.16"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.15/recall-mcp-gateway-darwin-arm64.tar.gz"
-      sha256 "f0bee4532c541837f2704cace9d687bad93ac88007d5fc1b5eb16e96049f6627"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.16/recall-mcp-gateway-darwin-arm64.tar.gz"
+      sha256 "721f2e7d44850f8372f0780db78a1f860f87a0f8b19abd63fb743cf8bfe9b2a1"
     end
     on_intel do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.15/recall-mcp-gateway-darwin-amd64.tar.gz"
-      sha256 "df16132c0ae81fdc9d650fd309e85e1c59e2c65ce635438445f44e4ce1d44be6"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.16/recall-mcp-gateway-darwin-amd64.tar.gz"
+      sha256 "a3d8a6a0c809e23e3818a875879cc9cf9001585e6d2cfdf7079b43af84fb693f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.15/recall-mcp-gateway-linux-arm64.tar.gz"
-      sha256 "600d5731950171d60297b193b55441d93fa2af8069e2babd932865e92697d60e"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.16/recall-mcp-gateway-linux-arm64.tar.gz"
+      sha256 "dc2dc78cfcb6fba0ec1232fd857bc54b4d830cae7bf2a1bbc1ad352db4586c48"
     end
     on_intel do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.15/recall-mcp-gateway-linux-amd64.tar.gz"
-      sha256 "27679a6e64bf1e70d72d591cf762e8f172572878b3316df0c9ebb83efbd000ee"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.16/recall-mcp-gateway-linux-amd64.tar.gz"
+      sha256 "dac3d4262c4ff3864d19ef0a1e6e19af8f0bc95042c31a4a3e0da4f5f1009bc0"
     end
   end
 

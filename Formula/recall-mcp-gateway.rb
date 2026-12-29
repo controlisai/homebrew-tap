@@ -11,28 +11,28 @@
 class RecallMcpGateway < Formula
   desc "MCP tool monitoring & governance gateway for AI agents"
   homepage "https://github.com/controlisai/recall-mcp-gateway"
-  version "1.0.0-beta.16"
+  version "1.1.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.16/recall-mcp-gateway-darwin-arm64.tar.gz"
-      sha256 "721f2e7d44850f8372f0780db78a1f860f87a0f8b19abd63fb743cf8bfe9b2a1"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.1.0/recall-mcp-gateway-darwin-arm64.tar.gz"
+      sha256 "272149436a0e0aa7af0435f4f1f668a0f933c53aca2d5b0fc59a9e8a813b8d54"
     end
     on_intel do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.16/recall-mcp-gateway-darwin-amd64.tar.gz"
-      sha256 "a3d8a6a0c809e23e3818a875879cc9cf9001585e6d2cfdf7079b43af84fb693f"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.1.0/recall-mcp-gateway-darwin-amd64.tar.gz"
+      sha256 "76894027ea8cb221f179023d888d62d4b59dff7fd0ead67036086e44715a996a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.16/recall-mcp-gateway-linux-arm64.tar.gz"
-      sha256 "dc2dc78cfcb6fba0ec1232fd857bc54b4d830cae7bf2a1bbc1ad352db4586c48"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.1.0/recall-mcp-gateway-linux-arm64.tar.gz"
+      sha256 "3d97ea8e586bcbbcdd426c45e0c590a710797fc836721bedd10dfec4091562a9"
     end
     on_intel do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.0.0-beta.16/recall-mcp-gateway-linux-amd64.tar.gz"
-      sha256 "dac3d4262c4ff3864d19ef0a1e6e19af8f0bc95042c31a4a3e0da4f5f1009bc0"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.1.0/recall-mcp-gateway-linux-amd64.tar.gz"
+      sha256 "ce88b6df2a9985457e6dce7fbcc61d0fd515e00d74c295af7de66e223a9f1347"
     end
   end
 

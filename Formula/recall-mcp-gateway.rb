@@ -11,28 +11,28 @@
 class RecallMcpGateway < Formula
   desc "MCP tool monitoring & governance gateway for AI agents"
   homepage "https://github.com/controlisai/recall-mcp-gateway"
-  version "1.1.0"
+  version "1.2.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.1.0/recall-mcp-gateway-darwin-arm64.tar.gz"
-      sha256 "272149436a0e0aa7af0435f4f1f668a0f933c53aca2d5b0fc59a9e8a813b8d54"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.2.0/recall-mcp-gateway-darwin-arm64.tar.gz"
+      sha256 "fd573f831cf00cb26dd988df9f32d516bc948fd795baa651ac5ee1b4a4d4aff3"
     end
     on_intel do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.1.0/recall-mcp-gateway-darwin-amd64.tar.gz"
-      sha256 "76894027ea8cb221f179023d888d62d4b59dff7fd0ead67036086e44715a996a"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.2.0/recall-mcp-gateway-darwin-amd64.tar.gz"
+      sha256 "149a614327e6a185bc8c373958bd60a482d1ebc282d07fa490349a8ac2a8329a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.1.0/recall-mcp-gateway-linux-arm64.tar.gz"
-      sha256 "3d97ea8e586bcbbcdd426c45e0c590a710797fc836721bedd10dfec4091562a9"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.2.0/recall-mcp-gateway-linux-arm64.tar.gz"
+      sha256 "bd99b4c4b588e4c4175bde6b3174ab4b53e60b6772b6860f040a59d5fb7036d7"
     end
     on_intel do
-      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.1.0/recall-mcp-gateway-linux-amd64.tar.gz"
-      sha256 "ce88b6df2a9985457e6dce7fbcc61d0fd515e00d74c295af7de66e223a9f1347"
+      url "https://github.com/controlisai/recall-mcp-gateway/releases/download/v1.2.0/recall-mcp-gateway-linux-amd64.tar.gz"
+      sha256 "394aaf10b44546a441148c70d7d0526c1fa458322f7e77c944994f7eca984d26"
     end
   end
 
